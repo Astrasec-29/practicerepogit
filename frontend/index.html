@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Records</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Record Management</h1>
+
+  <form id="studentForm">
+    <input type="number" id="rollno" placeholder="Roll No" required>
+    <input type="text" id="name" placeholder="Student Name" required>
+    <input type="number" id="marks" placeholder="Marks (0-100)" min="0" max="100" required>
+    <button type="submit">Add Student</button>
+  </form>
+  <p id="message"></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Marks</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+  </table>
+
+  <script src="../app.js"></script>
+</body>
+</html>
